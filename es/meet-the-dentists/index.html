@@ -26,8 +26,8 @@ var h=a.getAttribute('href')||'',u=a.href,p=a.pathname+a.hash,same=a.hostname===
 if(h.indexOf('tel:')===0)return ev('phone_call_click',h);
 if(h.indexOf('sms:')===0)return ev('text_click',h);
 if(h.indexOf('mailto:')===0)return ev('email_click',h);
-if(a.hasAttribute('data-book')||B.some(function(b){return b.charAt(0)==='/'?(same&&p===b):u.indexOf(b)>-1;}))ev('book_online_click',u);
-},true);})(["/book", "/book/", "/es/book", "/es/book/", "/make-an-appointment/", "/es/make-an-appointment/", "/schedule-an-appointment/", "/contact/#request", "/es/contact/#request", "/contact-us/#request", "/contact-us/appointment-request/", "typeform.com", "modento.io", "getweave.com", "nexhealth.com", "dental4.me", "localmed.com", "zocdoc.com"]);</script><!-- /elevate-tracking -->
+if(a.hasAttribute('data-book')||(same&&/^\/(es\/)?book(-[a-z0-9-]+)?\/?$/.test(a.pathname))||B.some(function(b){return b.charAt(0)==='/'?(same&&p===b):u.indexOf(b)>-1;}))ev('book_online_click',u);
+},true);})(["/book", "/book/", "/es/book", "/es/book/", "/make-an-appointment/", "/es/make-an-appointment/", "/schedule-an-appointment/", "/book-an-appointment/", "/es/book-an-appointment/", "/contact/#request", "/es/contact/#request", "/contact-us/#request", "/contact-us/appointment-request/", "typeform.com", "modento.io", "getweave.com", "nexhealth.com", "dental4.me", "localmed.com", "zocdoc.com"]);</script><!-- /elevate-tracking -->
 </head>
 <body class="has-chat">
 <a class="skip" href="#main">Saltar al contenido</a>

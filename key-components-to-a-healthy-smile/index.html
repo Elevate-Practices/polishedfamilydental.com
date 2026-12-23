@@ -25,8 +25,8 @@ var h=a.getAttribute('href')||'',u=a.href,p=a.pathname+a.hash,same=a.hostname===
 if(h.indexOf('tel:')===0)return ev('phone_call_click',h);
 if(h.indexOf('sms:')===0)return ev('text_click',h);
 if(h.indexOf('mailto:')===0)return ev('email_click',h);
-if(a.hasAttribute('data-book')||B.some(function(b){return b.charAt(0)==='/'?(same&&p===b):u.indexOf(b)>-1;}))ev('book_online_click',u);
-},true);})(["/book", "/book/", "/es/book", "/es/book/", "/make-an-appointment/", "/es/make-an-appointment/", "/schedule-an-appointment/", "/contact/#request", "/es/contact/#request", "/contact-us/#request", "/contact-us/appointment-request/", "typeform.com", "modento.io", "getweave.com", "nexhealth.com", "dental4.me", "localmed.com", "zocdoc.com"]);</script><!-- /elevate-tracking -->
+if(a.hasAttribute('data-book')||(same&&/^\/(es\/)?book(-[a-z0-9-]+)?\/?$/.test(a.pathname))||B.some(function(b){return b.charAt(0)==='/'?(same&&p===b):u.indexOf(b)>-1;}))ev('book_online_click',u);
+},true);})(["/book", "/book/", "/es/book", "/es/book/", "/make-an-appointment/", "/es/make-an-appointment/", "/schedule-an-appointment/", "/book-an-appointment/", "/es/book-an-appointment/", "/contact/#request", "/es/contact/#request", "/contact-us/#request", "/contact-us/appointment-request/", "typeform.com", "modento.io", "getweave.com", "nexhealth.com", "dental4.me", "localmed.com", "zocdoc.com"]);</script><!-- /elevate-tracking -->
 </head>
 <body class="has-chat">
 <a class="skip" href="#main">Skip to content</a>
@@ -53,7 +53,7 @@ if(a.hasAttribute('data-book')||B.some(function(b){return b.charAt(0)==='/'?(sam
 <p>Maintaining a healthy diet isn’t good for just your physical health, but your oral health too. When possible, avoid consuming food and drinks with processed sugar or starches as they tend to get stuck in between teeth and attract bacteria.</p>
 <h2>Visit Your Dentist Regularly</h2>
 <p>Even if you have great dental hygiene, it’s important to see your dentist on a regular basis. Your toothbrush and floss just don’t always cut it. Visiting your dentist will ensure your smile is in top shape by restoring cleanliness, ridding the mouth of cavities, and preventing other dental issues that may arise. </p>
-<p>It is our hope that all of our patients take the necessary steps to maintain good oral health. We want everyone to have a shining smile that is healthy and beautiful. If you have questions or would like to <a href="https://polishedfamily.wpengine.com/make-an-appointment/">schedule an appointment</a>, be sure to contact us!</p></article>
+<p>It is our hope that all of our patients take the necessary steps to maintain good oral health. We want everyone to have a shining smile that is healthy and beautiful. If you have questions or would like to <a href="/make-an-appointment/">schedule an appointment</a>, be sure to contact us!</p></article>
 <aside class="card post-side"><h3>Have a question about this?</h3><p>Our dentists in Fort Worth and Glen Rose are happy to help.</p>
 <ul class="rel"><li><a href="/dental-cleanings-in-fort-worth-tx/">Cleanings & exams in Fort Worth</a></li><li><a href="/dental-cleanings-in-glen-rose-tx/">Cleanings & exams in Glen Rose</a></li></ul><div class="acts"><a class="btn btn-book" href="/make-an-appointment/">Book online <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 11.8 6.7l4.3 4.3H4v2h12.1l-4.3 4.3 1.4 1.4L20 12z"/></svg></a><a class="btn btn-line" href="/contact/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Find an office</a></div></aside></div></section>
 </main>
