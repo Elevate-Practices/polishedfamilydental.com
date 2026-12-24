@@ -26,8 +26,8 @@ var h=a.getAttribute('href')||'',u=a.href,p=a.pathname+a.hash,same=a.hostname===
 if(h.indexOf('tel:')===0)return ev('phone_call_click',h);
 if(h.indexOf('sms:')===0)return ev('text_click',h);
 if(h.indexOf('mailto:')===0)return ev('email_click',h);
-if(a.hasAttribute('data-book')||B.some(function(b){return b.charAt(0)==='/'?(same&&p===b):u.indexOf(b)>-1;}))ev('book_online_click',u);
-},true);})(["/book", "/book/", "/es/book", "/es/book/", "/make-an-appointment/", "/es/make-an-appointment/", "/schedule-an-appointment/", "/contact/#request", "/es/contact/#request", "/contact-us/#request", "/contact-us/appointment-request/", "typeform.com", "modento.io", "getweave.com", "nexhealth.com", "dental4.me", "localmed.com", "zocdoc.com"]);</script><!-- /elevate-tracking -->
+if(a.hasAttribute('data-book')||(same&&/^\/(es\/)?book(-[a-z0-9-]+)?\/?$/.test(a.pathname))||B.some(function(b){return b.charAt(0)==='/'?(same&&p===b):u.indexOf(b)>-1;}))ev('book_online_click',u);
+},true);})(["/book", "/book/", "/es/book", "/es/book/", "/make-an-appointment/", "/es/make-an-appointment/", "/schedule-an-appointment/", "/book-an-appointment/", "/es/book-an-appointment/", "/contact/#request", "/es/contact/#request", "/contact-us/#request", "/contact-us/appointment-request/", "typeform.com", "modento.io", "getweave.com", "nexhealth.com", "dental4.me", "localmed.com", "zocdoc.com"]);</script><!-- /elevate-tracking -->
 </head>
 <body class="has-chat">
 <a class="skip" href="#main">Saltar al contenido</a>
@@ -54,7 +54,7 @@ if(a.hasAttribute('data-book')||B.some(function(b){return b.charAt(0)==='/'?(sam
 <p>Mantener una dieta saludable no es bueno solo para su salud física, sino también para su salud bucal. Cuando sea posible, evite consumir alimentos y bebidas con azúcar procesada o almidones, ya que tienden a atascarse entre los dientes y atraen bacterias.</p>
 <h2>Visite a su dentista con regularidad</h2>
 <p>Incluso si tiene una buena higiene dental, es importante que visite a su dentista con regularidad. El cepillo de dientes y el hilo dental no siempre lo cortan. Visitar a su dentista garantizará que su sonrisa esté en plena forma al restaurar la limpieza, eliminar las caries de la boca y prevenir otros problemas dentales que puedan surgir. </p>
-<p>Esperamos que todos nuestros pacientes tomen las medidas necesarias para mantener una buena salud bucal. Queremos que todos tengan una sonrisa brillante, saludable y hermosa. Si tiene preguntas o le gustaría<a href="https://polishedfamily.wpengine.com/make-an-appointment/"> agendar una cita de trabajo</a> , asegúrese de contactarnos!</p></article>
+<p>Esperamos que todos nuestros pacientes tomen las medidas necesarias para mantener una buena salud bucal. Queremos que todos tengan una sonrisa brillante, saludable y hermosa. Si tiene preguntas o le gustaría<a href="/es/make-an-appointment/"> agendar una cita de trabajo</a> , asegúrese de contactarnos!</p></article>
 <aside class="card post-side"><h3>¿Tiene alguna pregunta sobre esto?</h3><p>Nuestros dentistas en Fort Worth y Glen Rose con gusto le ayudan.</p>
 <ul class="rel"><li><a href="/es/dental-cleanings-in-fort-worth-tx/">Limpiezas y exámenes en Fort Worth</a></li><li><a href="/es/dental-cleanings-in-glen-rose-tx/">Limpiezas y exámenes en Glen Rose</a></li></ul><div class="acts"><a class="btn btn-book" href="/es/make-an-appointment/">Reserve en línea <svg aria-hidden="true" viewbox="0 0 24 24"><path d="M13.2 5.3 11.8 6.7l4.3 4.3H4v2h12.1l-4.3 4.3 1.4 1.4L20 12z"></path></svg></a><a class="btn btn-line" href="/es/contact/"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"></path></svg>Buscar un consultorio</a></div></aside></div></section>
 </main>
