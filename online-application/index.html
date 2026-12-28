@@ -44,9 +44,26 @@ if(a.hasAttribute('data-book')||(same&&/^\/(es\/)?book(-[a-z0-9-]+)?\/?$/.test(a
 </header>
 <main id="main">
 <section class="band"><div class="wrap band-in"><div><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Careers</li></ol></nav><p class="eyebrow"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.1 9.9L24 12l-9.9 2.1L12 24l-2.1-9.9L0 12l9.9-2.1z"/></svg>Careers</p><h1>Join our team</h1><p class="band-sub">We're always glad to meet great hygienists, assistants and front office team members in Fort Worth and Glen Rose.</p><div class="acts"><a class="btn btn-book" href="/make-an-appointment/">Book online <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 11.8 6.7l4.3 4.3H4v2h12.1l-4.3 4.3 1.4 1.4L20 12z"/></svg></a><a class="btn btn-line" href="/contact/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Find an office</a></div></div><figure class="frame"><img decoding="async" src="/assets/img/fw-doctors.webp" srcset="/assets/img/fw-doctors-480.webp 480w, /assets/img/fw-doctors-960.webp 960w, /assets/img/fw-doctors.webp 1920w" sizes="(max-width: 720px) 100vw, (max-width: 1000px) 90vw, 50vw" alt="Polished Family Dental dentists in the Fort Worth office" width="1200" height="800"></figure></div></section><section class="sec white"><div class="wrap"><div class="sec-head"><p class="eyebrow"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.1 9.9L24 12l-9.9 2.1L12 24l-2.1-9.9L0 12l9.9-2.1z"/></svg>Apply online</p><h2>Polished Family Dental <em>job application.</em></h2>
-<p>Fill out the application below. It takes a few minutes, and it goes straight to our hiring team.</p></div>
-<div class="apply-form" data-tf-widget="XlLwXat1" data-tf-opacity="100" data-tf-iframe-props="title=Polished Family Dental Job Application" data-tf-medium="snippet" style="width:100%;height:640px;"></div>
-<script src="https://embed.typeform.com/next/embed.js" defer></script>
+<p>Pick your office, then answer a few quick questions. It takes about two minutes, and it goes straight to that office's team.</p></div>
+<div data-office-choice data-title="Job application" data-on="btn btn-book" data-off="btn btn-line" style="text-align:center;margin:0 0 28px"><p style="margin:0 0 14px"><b>Which office are you applying to?</b></p><div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center"><a class="btn btn-line" data-office="Fort Worth" href="https://myteam.elevatepractices.com/apply/polished-family-dental-fw">Fort Worth</a><a class="btn btn-line" data-office="Glen Rose" href="https://myteam.elevatepractices.com/apply/polished-family-dental-gr">Glen Rose</a></div></div>
+<iframe loading="lazy" data-elevate-form="apply" title="Job application" hidden style="width:100%;min-height:640px;border:0"></iframe>
+<script>(function(){var O="https://myteam.elevatepractices.com",S={};addEventListener('message',function(e){try{var d=e.data;
+if(e.origin!==O||!d||d.source!=='elevate-form')return;
+var f=document.querySelector('iframe[data-elevate-form]');
+if(d.type==='height'&&f&&d.height>0)f.style.height=Math.ceil(d.height)+'px';
+if(d.type==='sent'&&!S[d.form||'form']){S[d.form||'form']=1;window.dataLayer=window.dataLayer||[];
+var g=window.gtag||function(){dataLayer.push(arguments);};g('event','generate_lead',{link_url:location.pathname,transport_type:'beacon'});}
+}catch(x){}});})();</script>
+<script>(function(){var c=document.querySelector('[data-office-choice]');if(!c)return;
+var a=c.querySelectorAll('a[data-office]'),f=document.querySelector('iframe[data-elevate-form]');if(!f)return;
+function pick(b,go){for(var i=0;i<a.length;i++){a[i].setAttribute('aria-pressed',a[i]===b?'true':'false');
+a[i].className=a[i]===b?c.dataset.on:c.dataset.off;}
+f.title=c.dataset.title+', '+b.dataset.office;f.style.height='';f.hidden=false;if(f.getAttribute('src')!==b.href)f.src=b.href;
+if(go)f.scrollIntoView({block:'nearest'});}
+for(var i=0;i<a.length;i++){a[i].setAttribute('role','button');a[i].setAttribute('aria-pressed','false');
+a[i].addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();pick(this,1);});
+a[i].addEventListener('keydown',function(e){if(e.key===' '){e.preventDefault();pick(this,1);}});}
+})();</script>
 <p class="fine center">Trouble with the form? Email your resume to Fort Worth at <a href="mailto:fortworth@polishedfamilydental.com">fortworth@polishedfamilydental.com</a> or Glen Rose at <a href="mailto:glenrose@polishedfamilydental.com">glenrose@polishedfamilydental.com</a>.</p></div></section>
 </main>
 <footer class="foot">

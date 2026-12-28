@@ -45,9 +45,26 @@ if(a.hasAttribute('data-book')||(same&&/^\/(es\/)?book(-[a-z0-9-]+)?\/?$/.test(a
 </header>
 <main id="main">
 <section class="band"><div class="wrap band-in"><div><nav aria-label="Ruta de navegación" class="crumbs"><ol><li><a href="/es/">Inicio</a></li><li aria-current="page">Empleos</li></ol></nav><p class="eyebrow"><svg aria-hidden="true" class="spark" viewbox="0 0 24 24"><path d="M12 0l2.1 9.9L24 12l-9.9 2.1L12 24l-2.1-9.9L0 12l9.9-2.1z"></path></svg>Empleos</p><h1>Únase a nuestro equipo</h1><p class="band-sub">Siempre nos da gusto conocer a excelentes higienistas, asistentes y personal de recepción en Fort Worth y Glen Rose.</p><div class="acts"><a class="btn btn-book" href="/es/make-an-appointment/">Reserve en línea <svg aria-hidden="true" viewbox="0 0 24 24"><path d="M13.2 5.3 11.8 6.7l4.3 4.3H4v2h12.1l-4.3 4.3 1.4 1.4L20 12z"></path></svg></a><a class="btn btn-line" href="/es/contact/"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"></path></svg>Buscar un consultorio</a></div></div><figure class="frame"><img decoding="async" alt="Dentistas de Polished Family Dental en el consultorio de Fort Worth" height="800" src="/assets/img/fw-doctors.webp" srcset="/assets/img/fw-doctors-480.webp 480w, /assets/img/fw-doctors-960.webp 960w, /assets/img/fw-doctors.webp 1920w" sizes="(max-width: 720px) 100vw, (max-width: 1000px) 90vw, 50vw" width="1200"/></figure></div></section><section class="sec white"><div class="wrap"><div class="sec-head"><p class="eyebrow"><svg aria-hidden="true" class="spark" viewbox="0 0 24 24"><path d="M12 0l2.1 9.9L24 12l-9.9 2.1L12 24l-2.1-9.9L0 12l9.9-2.1z"></path></svg>Solicite en línea</p><h2>Polished Family Dental <em>solicitud de empleo.</em></h2>
-<p>Complete la solicitud a continuación (está en inglés). Toma unos minutos y llega directamente a nuestro equipo de contratación.</p></div>
-<div class="apply-form" data-tf-iframe-props="title=Polished Family Dental Job Application" data-tf-medium="snippet" data-tf-opacity="100" data-tf-widget="XlLwXat1" style="width:100%;height:640px;"></div>
-<script defer="" src="https://embed.typeform.com/next/embed.js"></script>
+<p>Elija su consultorio y responda unas preguntas rápidas (están en inglés). Toma unos dos minutos y llega directamente al equipo de ese consultorio.</p></div>
+<div data-off="btn btn-line" data-office-choice="" data-on="btn btn-book" data-title="Solicitud de empleo" style="text-align:center;margin:0 0 28px"><p style="margin:0 0 14px"><b>¿A qué consultorio desea postularse?</b></p><div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center"><a class="btn btn-line" data-office="Fort Worth" href="https://myteam.elevatepractices.com/apply/polished-family-dental-fw">Fort Worth</a><a class="btn btn-line" data-office="Glen Rose" href="https://myteam.elevatepractices.com/apply/polished-family-dental-gr">Glen Rose</a></div></div>
+<iframe loading="lazy" data-elevate-form="apply" hidden="" style="width:100%;min-height:640px;border:0" title="Solicitud de empleo"></iframe>
+<script>(function(){var O="https://myteam.elevatepractices.com",S={};addEventListener('message',function(e){try{var d=e.data;
+if(e.origin!==O||!d||d.source!=='elevate-form')return;
+var f=document.querySelector('iframe[data-elevate-form]');
+if(d.type==='height'&&f&&d.height>0)f.style.height=Math.ceil(d.height)+'px';
+if(d.type==='sent'&&!S[d.form||'form']){S[d.form||'form']=1;window.dataLayer=window.dataLayer||[];
+var g=window.gtag||function(){dataLayer.push(arguments);};g('event','generate_lead',{link_url:location.pathname,transport_type:'beacon'});}
+}catch(x){}});})();</script>
+<script>(function(){var c=document.querySelector('[data-office-choice]');if(!c)return;
+var a=c.querySelectorAll('a[data-office]'),f=document.querySelector('iframe[data-elevate-form]');if(!f)return;
+function pick(b,go){for(var i=0;i<a.length;i++){a[i].setAttribute('aria-pressed',a[i]===b?'true':'false');
+a[i].className=a[i]===b?c.dataset.on:c.dataset.off;}
+f.title=c.dataset.title+', '+b.dataset.office;f.style.height='';f.hidden=false;if(f.getAttribute('src')!==b.href)f.src=b.href;
+if(go)f.scrollIntoView({block:'nearest'});}
+for(var i=0;i<a.length;i++){a[i].setAttribute('role','button');a[i].setAttribute('aria-pressed','false');
+a[i].addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();pick(this,1);});
+a[i].addEventListener('keydown',function(e){if(e.key===' '){e.preventDefault();pick(this,1);}});}
+})();</script>
 <p class="fine center">¿Problemas con el formulario? Envíe su currículum a Fort Worth a <a href="mailto:fortworth@polishedfamilydental.com">fortworth@polishedfamilydental.com</a> o a Glen Rose a <a href="mailto:glenrose@polishedfamilydental.com">glenrose@polishedfamilydental.com</a>.</p></div></section>
 </main>
 <footer class="foot">
